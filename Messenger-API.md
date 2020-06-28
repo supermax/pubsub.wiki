@@ -38,3 +38,57 @@ class Payload : IPayload
 
 }
 ```
+
+### Subscribe 
+
+```csharp
+// Payload – the type of Callback parameter
+// Callback – delegate (Action<T>) that will receive the payload
+Messenger.Default.Subscribe<Payload>(Callback);
+
+private static void Callback(Payload payload)
+{
+  // Callback logic
+}
+```
+
+### Subscribe with Predicate 
+
+```csharp
+// Predicate – delegate (Predicate<T>) that will receive payload to filter
+Messenger.Default.Subscribe<Payload>(Callback, Predicate);
+
+private static bool Predicate(Payload payload)
+{
+  // Predicate filter logic
+  // if function will return ‘false’ value, the Callback will not be invoked
+  return accepted;
+}
+```
+
+### Unsubscribe - Variant #1 
+
+```csharp
+// Payload – the type of Callback parameter that was subscribed
+// Callback – delegate (Action<Payload>) that was subscribed
+Messenger.Default.Unsubscribe<Payload>(Callback);
+
+private static void Callback(Payload payload)
+{
+  // Callback logic
+}
+```
+
+### Unsubscribe - Variant #2 
+
+```csharp
+// IPayload – the type of Callback parameter that was subscribed
+// Callback – delegate (Action<Payload>) that was subscribed
+Messenger.Default.Unsubscribe<IPayload>(Callback);
+
+// Payload class implements IPayload interface
+private static void Callback(Payload payload)
+{
+  // Callback logic
+}
+```
