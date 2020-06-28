@@ -39,4 +39,4 @@ public class Playground
     }
 }
 ```
-![david -> rex](Images/david - rex.png)
+![david -> rex](Images/david_rex.png)
