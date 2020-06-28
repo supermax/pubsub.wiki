@@ -4,3 +4,7 @@
 > Folders with name “Messaging” contain classes and scripts that are specific for the Messenger.
 ### Plugins / Core
 ![core](Images/pack_struct2.png)
+> Extensions – extensions classes
+> Objects – core base classes
+> Threading – multithreading related classes/scripts
+> WeakRef – weak reference handling classes
