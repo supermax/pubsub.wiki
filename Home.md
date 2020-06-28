@@ -19,4 +19,5 @@ This library will provide a pub-sub mechanism that is a part of SOLID principles
 [![Video-Instructions](http://img.youtube.com/vi/vI0XYKGAZLg/0.jpg)](http://www.youtube.com/watch?v=vI0XYKGAZLg)
 
 **Messenger Chart**
+
 ![Messenger](Images/messenger.gif)
