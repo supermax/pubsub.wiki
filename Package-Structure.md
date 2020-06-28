@@ -8,3 +8,7 @@
 > Objects – core base classes
 > Threading – multithreading related classes/scripts
 > WeakRef – weak reference handling classes
+### Plugins / Messaging
+![messaging](Images/pack_struct3.png)
+> Components – useful unity components
+> Monitor – debugging and monitoring tools
