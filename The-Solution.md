@@ -4,7 +4,7 @@
 * In case of subscriber’s destruction, it will be removed automatically from Messenger’s list, since it was referenced via **Weak Reference**.
 * Pub/Sub can be a great pattern in combination with _Dependency Injection_ (DP) and with _Inversion of Control_ (IoC), both part of _SOLID_ Principles.
 
-Usage of Messenger as Pub/Sub mechanism:
+### Usage of Messenger as Pub/Sub mechanism:
 
 ```csharp
 public class FetchStickPayload
@@ -37,4 +37,23 @@ public class Dog : Animal
      // callback - method that is invoked by Messenger and receives payload instance
      public void OnFetchStick(FetchStickPayload payload) { /* TODO handle stick fetching */ }
 }
+
+public class Playground
+{
+     public Human David { get; set; }
+     public Dog Billy { get; set; }
+     public Dog Mika { get; set; }
+
+     public void Subscribe()
+     { 
+         // subscribe callback Billy.OnFetchStick to FetchStickPayload
+         Messenger.Default.Subscribe<FetchStickPayload>(Billy.OnFetchStick);
+        
+         // subscribe callback Mika.OnFetchStick to FetchStickPayload with filter/predicate
+         Messenger.Default.Subscribe<FetchStickPayload>(Mika.OnFetchStick, CanFetchStick);
+     }
+
+     private bool CanFetchStick(FetchStickPayload payload) { /* TODO filter unwanted stick types */ }
+}
 ```
+![billi -> mika](Images/billi_mika.png)
