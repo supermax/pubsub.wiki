@@ -3,3 +3,38 @@
 * Classes/Modules will not be “familiar” with each other, this will allow better **encapsulation and less dependencies**.
 * In case of subscriber’s destruction, it will be removed automatically from Messenger’s list, since it was referenced via **Weak Reference**.
 * Pub/Sub can be a great pattern in combination with _Dependency Injection_ (DP) and with _Inversion of Control_ (IoC), both part of _SOLID_ Principles.
+
+Usage of Messenger as Pub/Sub mechanism:
+
+```csharp
+public class FetchStickPayload
+{
+     // stick type for filtering
+     public StickTypes StickType { get; set; }
+     
+     // the position of stick in the space
+     public Vector3 Position { get; set; }
+}
+
+// publisher
+public class Human
+{
+     public void PublishFetchStickPayload()
+     {
+         // publish new payload with specific data
+         Messenger.Default.Publish(
+              new FetchStickPayload 
+                       { 
+                              StickType = StickTypes.PlasticStick, 
+                              Position = new Vector3(1, 1, 0) 
+                       });
+     }
+}
+
+// subscriber
+public class Dog : Animal
+{
+     // callback - method that is invoked by Messenger and receives payload instance
+     public void OnFetchStick(FetchStickPayload payload) { /* TODO handle stick fetching */ }
+}
+```
