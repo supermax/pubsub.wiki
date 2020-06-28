@@ -40,3 +40,5 @@ public class Playground
 }
 ```
 ![david -> rex](Images/david_rex.png)
+> Rex.OnFetchStick is attached to David.FetchStick and David instance has reference to Rex instance. Rex instance will not be removed from the memory until it's handler OnFetchStick will be detached from FetchStick event or until David will be removed from the memory.
+![billi -> mika](Images/billi_mika.png)
