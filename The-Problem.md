@@ -41,4 +41,6 @@ public class Playground
 ```
 ![david -> rex](Images/david_rex.png)
 > Rex.OnFetchStick is attached to David.FetchStick and David instance has reference to Rex instance. Rex instance will not be removed from the memory until it's handler OnFetchStick will be detached from FetchStick event or until David will be removed from the memory.
-![billi -> mika](Images/billi_mika.png)
+
+![human -> rex](Images/human_rex.png)
+> Max.OnFetchBall is attached to Human.FetchBall and Max instance is referenced by static pointer Human.FetchBall. Max instance will not be removed from the memory until it's handler OnFetchBall will be detached from static event FetchBall. Static references are worse case of memory leaks.
