@@ -4,6 +4,8 @@
 * Include examples of message filtering and multithreading
 * Show “Best Practices” approach in implementation
 
+[WebGL Demo](https://supermax.github.io/pubsub/PubSub/index.html)
+
 ### Demo Structure
 **Folders / Files**
 ![demo_folders](Images/demo_struct.png)
