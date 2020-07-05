@@ -21,3 +21,7 @@ This library will provide a pub-sub mechanism that is a part of SOLID principles
 **Messenger Chart**
 
 ![Messenger](Images/messenger.gif)
+
+***
+
+[Project License](https://github.com/supermax/pubsub/wiki/LICENSE.md)
