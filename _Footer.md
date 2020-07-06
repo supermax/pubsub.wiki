@@ -1,1 +1,1 @@
-[Blog](https://supermax.github.io/pubsub) | [Project License](https://github.com/supermax/pubsub/wiki/LICENSE.md)
+[Blog](https://supermax.github.io/pubsub) | [Project License](https://github.com/supermax/pubsub/wiki/LICENSE)
