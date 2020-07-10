@@ -3,5 +3,6 @@
 * [Demo](https://supermax.github.io/pubsub/PubSub/index.html)
 * [Video](https://youtu.be/vI0XYKGAZLg)
 * [Blog](https://supermaxim.com/)
-* [Coding Style](https://github.com/supermax/UnityCodeStyle)
 * [Discord](https://discord.gg/aQpx8a)
+* [Asset Store](http://u3d.as/1HKn)
+* [Coding Style](https://github.com/supermax/UnityCodeStyle)
