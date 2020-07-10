@@ -4,3 +4,4 @@
 * [Video](https://youtu.be/vI0XYKGAZLg)
 * [Blog](https://supermaxim.com/)
 * [Coding Style](https://github.com/supermax/UnityCodeStyle)
+* [Discord](https://discord.gg/aQpx8a)
