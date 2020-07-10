@@ -3,3 +3,4 @@
 * [Demo](https://supermax.github.io/pubsub/PubSub/index.html)
 * [Video](https://youtu.be/vI0XYKGAZLg)
 * [Blog](https://supermaxim.com/)
+* [Coding Style](https://github.com/supermax/UnityCodeStyle)
