@@ -1,1 +1,1 @@
-[Discord](https://discord.gg/aQpx8a)    |    [Blog](https://supermax.github.io/pubsub)    |    [Project License](https://github.com/supermax/pubsub/wiki/LICENSE)
+[Discord](https://discord.gg/aQpx8a)    |    [Blog](https://supermax.github.io/pubsub)    |    [Project License](https://github.com/supermax/pubsub/wiki/LICENSE)    |    [Asset Store](http://u3d.as/1HKn)
